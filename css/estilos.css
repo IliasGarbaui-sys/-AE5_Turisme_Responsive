@@ -1,0 +1,218 @@
+/* ===============================
+   CONFIGURACIÓN GENERAL
+   =============================== */
+
+/* Esto se usa casi siempre para que los tamaños no se desmadren
+   y no tener que hacer calculos raros con padding y bordes */
+* {
+    box-sizing: border-box;
+}
+
+/* Estilo basico del body */
+body {
+    margin: 0; /* quitamos los margenes raros que pone el navegador */
+    font-family: Arial, sans-serif;
+    background-color: #f2f2f2;
+}
+
+
+/* ===============================
+   ENLACE FIJO (position fixed)
+   =============================== */
+
+.enlace-fijo {
+    position: fixed; /* se queda siempre visible */
+    top: 10px;
+    right: 10px;
+    background-color: #ff9800;
+    color: white;
+    padding: 10px;
+    text-decoration: none;
+    font-weight: bold;
+    z-index: 1000; /* para que no lo tapen otras cosas */
+}
+
+
+/* ===============================
+   GRID PRINCIPAL (3 columnas)
+   =============================== */
+
+.layout {
+    display: grid;
+    grid-template-columns: 1fr 3fr 1.5fr; /* menu - contenido - noticias */
+    gap: 15px;
+    padding: 15px;
+}
+
+
+/* ===============================
+   COLUMNA 1 - MENÚ
+   =============================== */
+
+.menu {
+    background-color: white;
+    padding: 15px;
+}
+
+.menu ul {
+    list-style: none; /* quitamos los puntitos */
+    padding: 0;
+}
+
+.menu li {
+    margin-bottom: 10px;
+}
+
+.menu a {
+    text-decoration: none;
+    color: #333;
+}
+
+
+/* ===============================
+   COLUMNA 2 - CONTENIDO
+   =============================== */
+
+.contenido {
+    background-color: white;
+    padding: 15px;
+}
+
+/* Separacion entre secciones para que no quede todo pegado */
+.contenido section {
+    margin-bottom: 30px;
+}
+
+
+/* ---------- GALERÍA ---------- */
+
+.galeria-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr); /* 3 columnas en ordenador */
+    gap: 10px;
+}
+
+/* Forzamos todas las imagenes a tener el mismo tamaño */
+.galeria-grid img {
+    width: 100%;
+    height: 180px; /* todas iguales de alto */
+    object-fit: cover; /* se recorta la imagen sin deformarla */
+    display: block;
+}
+
+
+/* ---------- FICHAS (LUGARES DE INTERÉS) ---------- */
+
+.ficha {
+    border: 1px solid #ccc;
+    padding: 10px;
+    margin-bottom: 15px;
+}
+
+.ficha img {
+    width: 100%;
+    height: 180px; /* mismo alto para todas */
+    object-fit: cover;
+    margin-bottom: 10px;
+}
+
+
+/* ---------- MAPA ---------- */
+
+.mapa-img {
+    width: 100%;
+    height: auto;
+    border: 1px solid #ccc;
+}
+
+
+/* ===============================
+   BLOQUE EXTRA
+   =============================== */
+
+#extra {
+    background-color: #e8f5e9;
+    padding: 15px;
+}
+
+
+/* ===============================
+   COLUMNA 3 - NOTICIAS
+   =============================== */
+
+.noticias {
+    background-color: white;
+    padding: 15px;
+}
+
+/* Todas las noticias tienen el mismo tamaño */
+.noticia {
+    border: 1px solid #ccc;
+    padding: 10px;
+    margin-bottom: 15px;
+}
+
+.noticia img {
+    width: 100%;
+    height: 120px; /* tamaño fijo para que no descuadre */
+    object-fit: cover;
+    margin-bottom: 8px;
+}
+
+.noticia h3 {
+    font-size: 16px;
+    margin: 5px 0;
+}
+
+.noticia p {
+    font-size: 14px;
+}
+
+
+/* ===============================
+   RESPONSIVE - TABLET
+   =============================== */
+/* iPad Mini aprox */
+
+@media (max-width: 900px) {
+
+    /* Pasamos a 2 columnas */
+    .layout {
+        grid-template-columns: 1fr 2fr;
+    }
+
+    /* Las noticias bajan abajo */
+    .noticias {
+        grid-column: span 2;
+    }
+
+    /* Galeria pasa a 2 columnas */
+    .galeria-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+
+/* ===============================
+   RESPONSIVE - MÓVIL
+   =============================== */
+/* iPhone aprox */
+
+@media (max-width: 600px) {
+
+    /* Todo en una sola columna */
+    .layout {
+        grid-template-columns: 1fr;
+    }
+
+    /* Galeria en una columna */
+    .galeria-grid {
+        grid-template-columns: 1fr;
+    }
+
+    /* Ajustamos un poco el enlace fijo para movil */
+    .enlace-fijo {
+        font-size: 14px;
+        padding: 8px;
+    }
+}

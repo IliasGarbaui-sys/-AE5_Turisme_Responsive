@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <!-- Meta viewport obligatorio para responsive -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Turismo en Valencia</title>
+
+    <!-- Enlace al css externo -->
+    <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+
+    <!-- Enlace fijo arriba a la derecha -->
+    <!-- Esto lo pide el enunciado (elemento flotante) -->
+    <a href="https://www.visitvalencia.com/" target="_blank" class="enlace-fijo">
+        Turismo Valencia
+    </a>
+
+    <!-- Contenedor principal con GRID -->
+    <div class="layout">
+
+        <!-- ================= COLUMNA 1 ================= -->
+        <!-- Menú lateral -->
+        <nav class="menu">
+            <h2>Menú</h2>
+            <!-- Enlaces a secciones de la columna central -->
+            <ul>
+                <li><a href="#galeria">Galería</a></li>
+                <li><a href="#lugares">Lugares de interés</a></li>
+                <li><a href="#mapa">Mapa</a></li>
+                <li><a href="#extra">Información extra</a></li>
+            </ul>
+        </nav>
+
+        <!-- ================= COLUMNA 2 ================= -->
+        <!-- Contenido principal -->
+        <main class="contenido">
+
+            <!-- ===== GALERÍA ===== -->
+            <section id="galeria">
+                <h2>Galería de Valencia</h2>
+
+                <!-- Grid de imágenes -->
+                <div class="galeria-grid">
+                    <!-- De momento no hay imagenes reales, luego se añaden -->
+                    <img src="imagenes/galeria1.jpg" alt="Valencia imagen 1">
+                    <img src="imagenes/galeria2.jpg" alt="Valencia imagen 2">
+                    <img src="imagenes/galeria3.jpg" alt="Valencia imagen 3">
+                    <img src="imagenes/galeria4.jpg" alt="Valencia imagen 4">
+                    <img src="imagenes/galeria5.jpg" alt="Valencia imagen 5">
+                    <img src="imagenes/galeria6.jpg" alt="Valencia imagen 6">
+                </div>
+            </section>
+
+            <!-- ===== LUGARES DE INTERÉS ===== -->
+            <section id="lugares">
+                <h2>Lugares de interés</h2>
+
+                <!-- Ficha 1 -->
+                <article class="ficha">
+                    <h3>Ciudad de las Artes y las Ciencias</h3>
+                    <img src="imagenes/artes-ciencias.jpg" alt="Ciudad de las Artes y las Ciencias">
+                    <p>
+                        Es uno de los sitios más famosos de Valencia. Tiene museos,
+                        edificios modernos y zonas para pasear. Es muy visitado por turistas.
+                    </p>
+                    <p><strong>Ubicación:</strong> Zona este de Valencia</p>
+                </article>
+
+                <!-- Ficha 2 -->
+                <article class="ficha">
+                    <h3>La Lonja de la Seda</h3>
+                    <img src="imagenes/lonja.jpg" alt="Lonja de la Seda">
+                    <p>
+                        Edificio histórico declarado Patrimonio de la Humanidad.
+                        Antiguamente se usaba para el comercio de la seda.
+                    </p>
+                    <p><strong>Ubicación:</strong> Centro histórico</p>
+                </article>
+
+                <!-- Ficha 3 -->
+                <article class="ficha">
+                    <h3>Playa de la Malvarrosa</h3>
+                    <img src="imagenes/malvarrosa.jpg" alt="Playa de la Malvarrosa">
+                    <p>
+                        Playa urbana muy conocida en Valencia.
+                        Tiene paseo marítimo y muchos restaurantes.
+                    </p>
+                    <p><strong>Ubicación:</strong> Zona costera</p>
+                </article>
+
+                <!-- Ficha 4 -->
+                <article class="ficha">
+                    <h3>Mercado Central</h3>
+                    <img src="imagenes/mercado-central.webp" alt="Mercado Central">
+                    <p>
+                        Uno de los mercados más grandes de Europa.
+                        Se venden productos frescos y el edificio es modernista.
+                    </p>
+                    <p><strong>Ubicación:</strong> Centro de Valencia</p>
+                </article>
+            </section>
+
+            <!-- ===== MAPA ===== -->
+            <section id="mapa">
+                <h2>Mapa de Valencia</h2>
+
+                <!-- Importante: es una imagen, NO un iframe -->
+                <img src="imagenes/mapa-valencia.jpg" alt="Mapa de Valencia" class="mapa-img">
+            </section>
+
+            <!-- ===== BLOQUE EXTRA (BOOTSTRAP) ===== -->
+            <!-- Este es el unico sitio donde se puede usar bootstrap -->
+            <section id="extra">
+                <h2>Información adicional</h2>
+
+                <!-- Aquí luego irá un componente bootstrap -->
+                <p>
+                    Valencia es conocida por su gastronomía, especialmente
+                    la paella y la horchata. Es una ciudad muy visitada todo el año.
+                </p>
+            </section>
+
+        </main>
+
+        <!-- ================= COLUMNA 3 ================= -->
+        <!-- Noticias -->
+        <aside class="noticias">
+            <h2>Últimas noticias</h2>
+
+            <!-- Noticia 1 -->
+            <article class="noticia">
+                <img src="imagenes/noticia-ajedrez.jpg" alt="Ajedrez Valencia">
+                <h3>València, cuna del ajedrez moderno</h3>
+                <p>
+                    València es considerada el lugar donde se escribieron
+                    las primeras reglas del ajedrez moderno hace más de 500 años...
+                    <a href="https://www.visitvalencia.com/noticias" target="_blank">leer más</a>
+                </p>
+            </article>
+
+            <!-- Noticia 2 -->
+            <article class="noticia">
+                <img src="imagenes/noticia-tortugas.jpg" alt="Tortugas marinas">
+                <h3>Liberación de tortugas marinas</h3>
+                <p>
+                    Varias crías de tortuga marina han sido liberadas en la playa
+                    del Saler dentro de un proyecto de conservación ambiental...
+                    <a href="https://www.visitvalencia.com/noticias" target="_blank">leer más</a>
+                </p>
+            </article>
+
+            <!-- Noticia 3 -->
+            <article class="noticia">
+                <img src="imagenes/noticia-playas.jpg" alt="Playas Valencia">
+                <h3>Las playas renuevan Banderas Azules</h3>
+                <p>
+                    Las playas de Valencia vuelven a obtener las Banderas Azules
+                    que reconocen la calidad y los servicios...
+                    <a href="https://www.visitvalencia.com/noticias" target="_blank">leer más</a>
+                </p>
+            </article>
+
+            <!-- Noticia 4 -->
+            <article class="noticia">
+                <img src="imagenes/noticia-fallas.jpg" alt="Fallas">
+                <h3>Las Fallas atraen miles de turistas</h3>
+                <p>
+                    Las Fallas siguen siendo uno de los eventos más importantes
+                    de la ciudad y atraen a visitantes de todo el mundo...
+                    <a href="https://www.visitvalencia.com/noticias" target="_blank">leer más</a>
+                </p>
+            </article>
+
+            <!-- Noticia 5 -->
+            <article class="noticia">
+                <img src="imagenes/noticia-turismo.jpg" alt="Turismo sostenible">
+                <h3>València apuesta por turismo sostenible</h3>
+                <p>
+                    La ciudad sigue apostando por un turismo más sostenible
+                    combinando cultura, gastronomía y naturaleza...
+                    <a href="https://www.visitvalencia.com/noticias" target="_blank">leer más</a>
+                </p>
+            </article>
+
+        </aside>
+
+    </div>
+
+</body>
+</html>
