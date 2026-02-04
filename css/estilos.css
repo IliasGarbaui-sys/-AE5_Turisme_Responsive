@@ -2,44 +2,43 @@
    CONFIGURACIÓN GENERAL
    =============================== */
 
-/* Esto se usa casi siempre para que los tamaños no se desmadren
-   y no tener que hacer calculos raros con padding y bordes */
+/* Control del tamaño de los elementos */
 * {
     box-sizing: border-box;
 }
 
-/* Estilo basico del body */
+/* Estilo básico del body */
 body {
-    margin: 0; /* quitamos los margenes raros que pone el navegador */
+    margin: 0; /* márgenes por defecto */
     font-family: Arial, sans-serif;
-    background-color: #f2f2f2;
+    background-color: #e6e2d3; /* color beige */
 }
 
 
 /* ===============================
-   ENLACE FIJO (position fixed)
+   ENLACE FIJO
    =============================== */
 
 .enlace-fijo {
-    position: fixed; /* se queda siempre visible */
+    position: fixed; /* siempre visible */
     top: 10px;
     right: 10px;
-    background-color: #ff9800;
-    color: white;
+    background-color: #7b4f9d;
+    color: #fefefe;
     padding: 10px;
     text-decoration: none;
     font-weight: bold;
-    z-index: 1000; /* para que no lo tapen otras cosas */
+    z-index: 1000; /* prioridad */
 }
 
 
 /* ===============================
-   GRID PRINCIPAL (3 columnas)
+   GRID PRINCIPAL
    =============================== */
 
 .layout {
     display: grid;
-    grid-template-columns: 1fr 3fr 1.5fr; /* menu - contenido - noticias */
+    grid-template-columns: 1fr 3fr 1.5fr; /* menú - contenido - noticias */
     gap: 15px;
     padding: 15px;
 }
@@ -50,12 +49,13 @@ body {
    =============================== */
 
 .menu {
-    background-color: white;
+    background-color: #f7f1e1; /* color crema */
     padding: 15px;
+    border: 1px solid #bfa980;
 }
 
 .menu ul {
-    list-style: none; /* quitamos los puntitos */
+    list-style: none; /* sin viñetas */
     padding: 0;
 }
 
@@ -65,7 +65,7 @@ body {
 
 .menu a {
     text-decoration: none;
-    color: #333;
+    color: #4a3f35;
 }
 
 
@@ -74,11 +74,12 @@ body {
    =============================== */
 
 .contenido {
-    background-color: white;
+    background-color: #ffffff;
     padding: 15px;
+    border: 1px solid #c2c2c2;
 }
 
-/* Separacion entre secciones para que no quede todo pegado */
+/* Separación entre secciones */
 .contenido section {
     margin-bottom: 30px;
 }
@@ -88,30 +89,32 @@ body {
 
 .galeria-grid {
     display: grid;
-    grid-template-columns: repeat(3, 1fr); /* 3 columnas en ordenador */
+    grid-template-columns: repeat(3, 1fr); /* 3 columnas */
     gap: 10px;
 }
 
-/* Forzamos todas las imagenes a tener el mismo tamaño */
+/* Imágenes del mismo tamaño */
 .galeria-grid img {
     width: 100%;
-    height: 180px; /* todas iguales de alto */
-    object-fit: cover; /* se recorta la imagen sin deformarla */
+    height: 180px;
+    object-fit: cover; /* recorte sin deformar */
     display: block;
+    border: 2px solid #8d8d8d;
 }
 
 
-/* ---------- FICHAS (LUGARES DE INTERÉS) ---------- */
+/* ---------- FICHAS ---------- */
 
 .ficha {
-    border: 1px solid #ccc;
+    border: 1px solid #8a8a8a;
     padding: 10px;
     margin-bottom: 15px;
+    background-color: #f0f4f8; /* azul claro */
 }
 
 .ficha img {
     width: 100%;
-    height: 180px; /* mismo alto para todas */
+    height: 180px;
     object-fit: cover;
     margin-bottom: 10px;
 }
@@ -122,7 +125,7 @@ body {
 .mapa-img {
     width: 100%;
     height: auto;
-    border: 1px solid #ccc;
+    border: 2px dashed #6b705c; /* borde decorativo */
 }
 
 
@@ -131,8 +134,9 @@ body {
    =============================== */
 
 #extra {
-    background-color: #e8f5e9;
+    background-color: #d7e3d8; /* verde claro */
     padding: 15px;
+    border: 1px solid #7a8f7a;
 }
 
 
@@ -141,20 +145,22 @@ body {
    =============================== */
 
 .noticias {
-    background-color: white;
+    background-color: #fdf6ec; /* color claro */
     padding: 15px;
+    border: 1px solid #c9b79c;
 }
 
-/* Todas las noticias tienen el mismo tamaño */
+/* Estilo de cada noticia */
 .noticia {
-    border: 1px solid #ccc;
+    border: 1px solid #9e9e9e;
     padding: 10px;
     margin-bottom: 15px;
+    background-color: #ffffff;
 }
 
 .noticia img {
     width: 100%;
-    height: 120px; /* tamaño fijo para que no descuadre */
+    height: 120px; /* tamaño fijo */
     object-fit: cover;
     margin-bottom: 8px;
 }
@@ -162,31 +168,32 @@ body {
 .noticia h3 {
     font-size: 16px;
     margin: 5px 0;
+    color: #3f3f3f;
 }
 
 .noticia p {
     font-size: 14px;
+    color: #555;
 }
 
 
 /* ===============================
    RESPONSIVE - TABLET
    =============================== */
-/* iPad Mini aprox */
 
 @media (max-width: 900px) {
 
-    /* Pasamos a 2 columnas */
+    /* Dos columnas */
     .layout {
         grid-template-columns: 1fr 2fr;
     }
 
-    /* Las noticias bajan abajo */
+    /* Noticias abajo */
     .noticias {
         grid-column: span 2;
     }
 
-    /* Galeria pasa a 2 columnas */
+    /* Galería en 2 columnas */
     .galeria-grid {
         grid-template-columns: repeat(2, 1fr);
     }
@@ -196,21 +203,20 @@ body {
 /* ===============================
    RESPONSIVE - MÓVIL
    =============================== */
-/* iPhone aprox */
 
 @media (max-width: 600px) {
 
-    /* Todo en una sola columna */
+    /* Una columna */
     .layout {
         grid-template-columns: 1fr;
     }
 
-    /* Galeria en una columna */
+    /* Galería en una columna */
     .galeria-grid {
         grid-template-columns: 1fr;
     }
 
-    /* Ajustamos un poco el enlace fijo para movil */
+    /* Ajuste del enlace fijo */
     .enlace-fijo {
         font-size: 14px;
         padding: 8px;
